@@ -1,8 +1,13 @@
-- 👋 Hi, I’m @thebootable
-- 👀 I’m interested in having fun coding small applications to make my life easier
-- 🌱 I’m currently learning JavaScript and a lot about Authentication. I'm studying business informatics, so I'm more fiddling with things than actually doing bigger projects.
-- 💞️ I’m looking to collaborate on Authentication, e.g. OAuth, Authentik and Keycloak
-- 📫 How to reach me: Does GitHub have DMs?
+# Hi, I’m @thebootable 👋
+
+Process consultant by day and volunteer tech person for [JuKi Schömberg e.V.](https://juki-schoemberg.de) the rest of the time. The JuKi is a youth culture nonprofit in the Black Forest, best known for **Schömsala**, its children's play city. I'm a big fan of self-hosting.
+
+- 👀 I still love building small applications that make life easier, these days mostly for our volunteers
+- 🎟️ I build pretix plugins (bag numbers, report builder, parent helper duties) → [@juki-schoemberg](https://github.com/juki-schoemberg)
+- 🧰 I self-host way too much: Authentik, Traefik, Ghost, Nextcloud, mailcow, n8n, Home Assistant, ...
+- 🌱 Currently exploring AI-assisted development, MCP and agents that actually help a nonprofit
+- 💞️ Happy to collaborate on Authentik/OAuth, pretix or anything club-tech
+- 📫 How to reach me: still feel free to open an issue or find me via the JuKi website
 
 <!---
 thebootable/thebootable is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
