@@ -1,6 +1,6 @@
 # Hi, I’m @thebootable 👋
 
-Process consultant by day and volunteer tech person for [JuKi Schömberg e.V.](https://juki-schoemberg.de) the rest of the time. The JuKi is a youth culture nonprofit in the Black Forest, best known for **Schömsala**, its children's play city. I'm a big fan of self-hosting.
+Process digitalization consultant by day and volunteer tech person for [JuKi Schömberg e.V.](https://juki-schoemberg.de) the rest of the time. The JuKi is a youth culture nonprofit in the Black Forest, best known for **Schömsala**, its children's play city. I'm a big fan of self-hosting.
 
 - 👀 I still love building small applications that make life easier, these days mostly for our volunteers
 - 🎟️ I build pretix plugins (bag numbers, report builder, parent helper duties) → [@juki-schoemberg](https://github.com/juki-schoemberg)
